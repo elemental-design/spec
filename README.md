@@ -1,0 +1,2 @@
+# spec
+Elemental Design Specification
